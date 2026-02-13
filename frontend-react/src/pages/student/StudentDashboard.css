@@ -1,0 +1,15 @@
+.student-dashboard {
+  padding: 40px 20px;
+}
+
+.student-dashboard h1 {
+  font-size: 32px;
+  margin-bottom: 32px;
+  color: var(--gray-900);
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--gray-600);
+  padding: 40px;
+}

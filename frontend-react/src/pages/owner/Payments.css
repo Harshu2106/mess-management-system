@@ -1,0 +1,42 @@
+.payments-page {
+  padding: 40px 20px;
+}
+
+.payments-page h1 {
+  font-size: 32px;
+  margin-bottom: 32px;
+  color: var(--gray-900);
+}
+
+.stat-number.success {
+  color: var(--secondary);
+}
+
+.stat-number.warning {
+  color: var(--warning);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.card-header h2 {
+  font-size: 20px;
+  color: var(--gray-900);
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

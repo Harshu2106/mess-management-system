@@ -1,0 +1,36 @@
+.student-payments-page {
+  padding: 40px 20px;
+}
+
+.student-payments-page h1 {
+  font-size: 32px;
+  margin-bottom: 32px;
+  color: var(--gray-900);
+}
+
+.bill-summary {
+  margin-top: 16px;
+}
+
+.bill-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.bill-item.total {
+  font-size: 18px;
+  border-bottom: none;
+  padding-top: 16px;
+  margin-top: 8px;
+  border-top: 2px solid var(--gray-300);
+}
+
+.bill-item span {
+  color: var(--gray-600);
+}
+
+.bill-item strong {
+  color: var(--gray-900);
+}

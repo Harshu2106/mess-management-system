@@ -1,0 +1,82 @@
+.scan-page {
+  padding: 40px 20px;
+}
+
+.scan-page h1 {
+  font-size: 32px;
+  margin-bottom: 32px;
+  color: var(--gray-900);
+}
+
+.scan-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.scan-instructions {
+  margin-bottom: 32px;
+  padding: 20px;
+  background: var(--gray-50);
+  border-radius: 8px;
+}
+
+.scan-instructions h2 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: var(--gray-900);
+}
+
+.scan-instructions ol {
+  margin-left: 20px;
+  color: var(--gray-700);
+  line-height: 1.8;
+}
+
+.manual-scan {
+  margin-bottom: 24px;
+}
+
+.manual-scan h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: var(--gray-700);
+}
+
+.manual-scan textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--gray-300);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: monospace;
+  margin-bottom: 12px;
+  resize: vertical;
+}
+
+.manual-scan textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.scan-note {
+  margin-top: 24px;
+  padding: 20px;
+  background: #fffbeb;
+  border-left: 4px solid var(--warning);
+  border-radius: 4px;
+}
+
+.scan-note p {
+  margin-bottom: 12px;
+  color: var(--gray-700);
+}
+
+.scan-note ul {
+  margin-left: 20px;
+  color: var(--gray-600);
+  line-height: 1.8;
+}
